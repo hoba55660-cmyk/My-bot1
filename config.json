@@ -1,0 +1,20 @@
+{
+    "sudo": 7416903753,
+    "start_msg": "︎مرحبا بكم في اقوي بوت رشق علي الساحه",
+    "prices": {
+        "member": 1000,
+        "link": 1,
+        "vote": 100,
+        "react": 100,
+        "forward": 100,
+        "view": 100,
+        "poll": 100,
+        "userbot": 100,
+        "linkbot": 100,
+        "linkbot2": 100,
+        "comments": 100,
+        "spam": 100
+    },
+    "bot_token": "8809357821:AAGX1WfVXBvb-lEXgF_ThaTWs8U8zdGGVII",
+    "give_bot_token": "8807528978:AAGpI42mUVfHz8QwgJo453ktO91Hm7eZWUs"
+}
